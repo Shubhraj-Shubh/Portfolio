@@ -65,7 +65,7 @@ export function About() {
               I'm looking for AI engineer and backend roles. The resume is one click away and the code is on GitHub.
             </p> */}
             <p className="text-base sm:text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
-I'm a final-year <span className="text-blue-600 font-semibold">B.S. (Hons.) Chemistry</span> student at IIT Kharagpur, with a micro-specialisation in AI and Applications. Most of what I build sits between a model and a real system: an agent that has to be stopped before it writes, a retrieval pipeline that has to be measured, a ledger that has to stay correct when two people edit it at once.
+I'm a final-year B.S. (Hons.) Chemistry student at <span className="text-blue-600 font-semibold">IIT Kharagpur</span>, with a micro-specialisation in AI and Applications. Most of what I build sits between a model and a real system: an agent that has to be stopped before it writes, a retrieval pipeline that has to be measured, a ledger that has to stay correct when two people edit it at once.
 </p>
 
 <p className="text-base sm:text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
