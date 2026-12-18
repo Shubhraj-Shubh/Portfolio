@@ -26,6 +26,10 @@ import {
   SiWebrtc,
   SiTwilio, 
   SiGooglegemini,
+  SiPython,
+  SiLangchain,
+  SiFastapi,
+  SiDocker,
 } from 'react-icons/si';
 
 // Define reusable tech stack icons & colors
@@ -65,89 +69,80 @@ const techStacks = {
   twilio: { icon: SiTwilio, name: "Twilio API", color: '#F22F46' }, 
   gemini: { icon: SiGooglegemini, name: "Gemini API", color: '#4285F4' }, 
 
+  // AI & runtime
+  python: { icon: SiPython, name: "Python", color: '#3776AB' },
+  langgraph: { icon: SiLangchain, name: "LangGraph", color: '#1C3C3C' },
+  fastapi: { icon: SiFastapi, name: "FastAPI", color: '#009688' },
+  docker: { icon: SiDocker, name: "Docker", color: '#2496ED' },
+
   
 };
 
 // Define projects data
 const projects = [
-
+  {
+    title: 'TripMate',
+    description:
+      'AI trip planner and expense splitter. Five LangGraph specialists plan a trip in parallel and return a draft you approve or send back with feedback. The assistant can only propose ledger changes, never commit them: it has no mutating tools, and a write happens after a confirm click. Every expense updates a balance matrix, so the settlement view nets debts instead of listing every pairwise one.',
+    image: '/assets/TripMate.png',
+    link: 'https://trip-mate-azure-one.vercel.app',
+    github: 'https://github.com/Shubhraj-Shubh/TripMate',
+    techStack: [
+      techStacks.langgraph,
+      techStacks.python,
+      techStacks.fastapi,
+      techStacks.react,
+      techStacks.mongodb,
+      techStacks.vercel,
+    ],
+  },
 
   {
-  title: 'MakeVideo AI Pro',
-  description: "Built this because creating videos shouldn't require a film degree! An AI-powered platform that turns your text prompts into cinematic clips, accessible via a sleek web app or directly from WhatsApp. Now you can direct your next masterpiece from your chat 🎬",
-  image: '/assets/MakeVideo_AI_Pro.png', 
-  link: 'https://make-video-ai-pro.vercel.app/',
-  github: 'https://github.com/Shubhraj-Shubh/MakeVideo-AI-Pro', 
-  techStack: [
-    techStacks.next,
-    techStacks.javascript,
-    techStacks.postgresql,
-    techStacks.twilio,
-    techStacks.gemini,
-    techStacks.vercel,
-  ],
-},
+    title: 'MockMate AI',
+    description:
+      'AI mock interviewer. A LangGraph state machine runs the interview: DSA questions with code executed in an isolated sandbox against real test cases, complexity follow-ups, then a CV round that grills you on your own resume using a knowledge graph built from it. Every turn is checkpointed, so a reload does not lose the transcript.',
+    image: '/assets/MockMate.png',
+    github: 'https://github.com/Shubhraj-Shubh/MockMate-AI',
+    techStack: [
+      techStacks.langgraph,
+      techStacks.python,
+      techStacks.fastapi,
+      techStacks.react,
+      techStacks.mongodb,
+      techStacks.docker,
+    ],
+  },
 
-{
-  title: 'CrackCourse AI',
-  description: "Built this because learning online shouldn't feel like a wild goose chase! An AI-powered platform where you can generate personalized courses, track progress, and explore curated content: all in a sleek, responsive UI. No more endless “best tutorial for X” searches 😎",
-  image: '/assets/CrackCourse_AI.png',
-  link: 'https://crack-course-ai.vercel.app/',
-  github: 'https://github.com/Shubhraj-Shubh/CrackCourse-AI',
-  techStack: [
-    techStacks.next,
-    techStacks.javascript,
-    techStacks.tailwind,
-    techStacks.shadcn,
-    techStacks.postgresql,
-    techStacks.vercel,
-  ],
-},
+  {
+    title: 'Smart Mess',
+    description:
+      'Mess management for Patel Hall, IIT Kharagpur, in daily use: 80,000+ entries and 15 lakh+ rupees recorded in stored transactions. Card scanning gives one plate per student, which closed proxy meals at large events. Admins handle menus, polls, feedback, fines and bulk onboarding.',
+    image: '/assets/SmartMess.png',
+    link: 'https://smart-mess.netlify.app',
+    github: 'https://github.com/Shubhraj-Shubh/Smart-Mess',
+    techStack: [
+      techStacks.next,
+      techStacks.typescript,
+      techStacks.mongodb,
+      techStacks.tailwind,
+    ],
+  },
 
-
-
-{
-  title: 'TalkSpace',
-  description: 'Built my own video calling app because why rely on Zoom when you can have your own? TalkSpace lets you host smooth video/audio calls, live chat, and even share your screen: all with real-time magic powered by WebRTC and Socket.io. Modern UI, secure auth.',
-  image: '/assets/TalkSpace.png',
-  link: 'https://talkspace-0.onrender.com',
-  github: 'https://github.com/Shubhraj-Shubh/TalkSpace',
-  techStack: [
-    techStacks.react,
-    techStacks.express,
-    techStacks.webrtc,
-    techStacks.socket,
-    techStacks.mongodb,
-    techStacks.materialui,
-  ],
-},
-
-
-
-{
-  title: 'SplitMate',
-  description: "Built this because splitting trip expenses shouldn't require a math degree! SplitMate makes it easy to track expenses, see who owes whom, and visualize spending with clear charts. So, you can focus on making memories, not calculating balances 💸",
-  image: '/assets/SplitMate.png',
-  link: 'https://split-mate-two.vercel.app/',
-  github: 'https://github.com/Shubhraj-Shubh/SplitMate',
-  techStack: [
-    techStacks.react,
-    techStacks.node,
-    techStacks.express,
-    techStacks.mongodb,
-    techStacks.vercel,
-    techStacks.render,
-  ],
-},
-
- 
+  {
+    title: 'Redis-like key-value store',
+    description:
+      'In-memory key-value store written in C++17 with no third-party libraries. A single-threaded poll() event loop over sockets, a TLV binary protocol, a hash table that resizes with progressive rehashing, sorted sets on a balanced binary search tree, and a min-heap for key expiry.',
+    image: '/assets/RedisStore.png',
+    github: 'https://github.com/Shubhraj-Shubh/Redis-Like-In-Memory-Key-Value-Store',
+    techStack: [techStacks.cpp],
+  },
 ];
 
 export function Projects() {
   return (<SectionBackground>
     <section id="projects">
       <div className="container mx-auto px-8">
-        <SectionTitle subtitle="My code babies - they're not perfect, but they're mine and I love them">Projects</SectionTitle>
+        <SectionTitle subtitle="Things I have built and still maintain, from an AI planner to a key-value store written from scratch">Projects</SectionTitle>
 
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project) => (

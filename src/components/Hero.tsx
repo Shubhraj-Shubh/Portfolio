@@ -7,19 +7,10 @@ import { ActionButtons } from './hero/ActionButtons';
 
 export function Hero() {
 const roles = [
-  "Full-Stack Developer",
-  "EdTech Builder",
-  "Competitive Programmer",
-  "Problem Solver",
-  "Startup Co-Founder",
-  "Tech Explorer",
-  "Caffeine-Powered Coder",
-  "Night Canteen Regular",       
-  "Hostel WiFi Debugger",          
-  "Assignment Deadline Sprinter",  
-  "IIT KGP Mess Food Survivor",    
-  "Sleepless Debugging Ninja",     
-  "Campus Marathon Walker"       
+  "AI Engineer",
+  "Backend Engineer",
+  "LangGraph and RAG",
+  "Full-Stack Developer"
 ];
 
 

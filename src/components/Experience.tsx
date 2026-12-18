@@ -4,38 +4,27 @@ import { ExperienceCard } from "./ui/ExperienceCard";
 
 const experiences = [
   {
-    title: "Co-Founder & Tech Head",
-    company: "Crack NCET: EdTech Startup",
-    period: "August 2024 - Present",
-    description: `My first deep dive into the startup world! Co-founded Crack NCET, an EdTech platform for NCET exam prep, growing it to 1,447+ subscribers and 3,700+ watch-hours.  
-The highlight? Launched a WordPress site on Hostinger attracting students for paid mock tests, generating ₹20K+ revenue by integrating Moodle LMS with Razorpay payments.  
-Built CrackCourse AI on Next.js using a multi-API stack (Gemini, YouTube) that cut educator course creation time by 90%, making personalized course discovery easier for students.  
-Collaborated with 6 educators to boost student scores by up to 70% using data-driven improvements. Also launched a public course explorer with 20+ AI-powered courses, progress tracking, and Clerk-based authentication.  
-All in all, an exciting journey of building, learning, and impacting student success!`,
-    skills: ["Next.js", "Clerk", "ShadCN/UI", "PostgreSQL", "JavaScript (ES6+)",  "Gemini API", "YouTube API","Vercel"],
+    title: "Software Development Engineer Intern, AI Products",
+    company: "TCG Digital",
+    period: "May 2026 - July 2026",
+    description: `Built an AI Control Tower prototype for supply-chain operations: a LangGraph agent that classifies a KPI breach and proposes three scored recovery plans, then executes the chosen one a single tool call at a time, pausing before every step with interrupt_before and a SQLite checkpointer so an operator approves each write.
+Execution runs through decoupled FastMCP servers over stdio, each tool tagged with a mutates flag that the code enforces, so the read-only assistant cannot change anything.
+Separately, built a retrieval evaluation harness for the SOP and contract documents: structure-aware chunking, dense retrieval with BM25 and reciprocal rank fusion, a cross-encoder reranker, and recall@k, precision@k and MRR scored against a labelled set.
+Also built an enterprise research engine that plans a report, writes its sections in parallel and cites every claim to a source or a document page.`,
+    skills: ["LangGraph", "LangChain", "FastMCP", "Gemini", "RAG", "FastAPI", "Python"],
   },
 
   {
-  title: "Member | Web Development Team",
-  company: "Technology Adventure Society (TAdS), IIT Kharagpur",
-  period: "August 2024 - June 2025",
-  description: `Part of the awesome TAdS web dev crew, keeping our official website up-to-date and running smoothly on every device (because no one likes a broken layout 🙃). 
-  Conducted hands-on workshops for first-year students, breaking down Git, HTML, CSS, and JavaScript fundamentals in a way that actually makes sense. 
-  Helping newbies take their first steps into coding and seeing them build something real? Easily one of the most satisfying parts of the job.`,
-  skills: ["HTML", "CSS", "JavaScript", "Git", "Responsive Design", "Teaching","Team Leadership"],
-},
-
-{
-  title: "Senior Executive Member | Web Development Team",
-  company: "KodeinKGP: Technology Web3.0 Society, IIT Kharagpur",
-  period: "July 2024 - May 2025",
-  description: `Part of the KodeinKGP web dev squad, where I got to level up the Q&A page with checkbox filters and a favorites feature (because finding questions shouldn't feel like a maze 🧩). 
-  Took on a full redesign of the interface so it looks great and works flawlessly on any device, while adding smooth topic-wise filtering for better navigation. 
-  Turning a cluttered page into something clean, responsive, and actually fun to use? Yep, that was the goal — and we nailed it.`,
-  skills: ["HTML", "CSS", "JavaScript","React", "Responsive Design", "UI/UX", "Frontend Optimization", "Feature Implementation"],
-},
-
-
+    title: "Founding Full-Stack Engineer",
+    company: "Crack NCET",
+    period: "August 2025 - April 2026",
+    description: `Built the computer-based test engine: sectioned papers, server-side timing and automatic submission at the deadline.
+Answers save on the device and sync in the background, so a dropped connection does not cost the student progress.
+Razorpay payments confirmed by webhook, session-based login on one device, and dashboards for four roles.
+Teachers upload questions as Markdown, and Gemini translates them to Hindi with maths and diagrams protected.
+Large lecture videos upload in parts to object storage and stream as HLS after an external transcoder converts them.`,
+    skills: ["Next.js", "TypeScript", "PostgreSQL", "Razorpay", "Gemini API", "Vercel"],
+  },
 ];
 
 export function Experience() {
@@ -43,7 +32,7 @@ export function Experience() {
     <SectionBackground>
       <section id="experience">
         <div className="container mx-auto px-8">
-          <SectionTitle subtitle="My journey from 'Hello World' to leading teams and building stuffs">Experience</SectionTitle>
+          <SectionTitle subtitle="Two roles: AI products at TCG Digital, and the founding engineering seat at Crack NCET">Experience</SectionTitle>
           <div className="relative border-l-2 border-blue-600 dark:border-blue-500 max-w-5xl mx-auto space-y-10">
             {experiences.map((exp, index) => (
               <ExperienceCard key={index} {...exp} />

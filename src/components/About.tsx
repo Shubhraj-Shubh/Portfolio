@@ -6,41 +6,41 @@ import { SectionBackground } from "./ui/SectionBackground";
 const aboutSections = [
   {
     icon: User2,
-    title: "Who I Am",
+    title: "What I Work On",
     description: [
-      "A guy who fell in love with code and can't stop building stuff.",
-      "I get excited when I solve tricky bugs (yeah, I'm that weird 😅).",
-      "Always learning something new and fitting it into my projects.",
+      "Agents that are allowed to propose but not to act: the model gets propose-only tools, and a write needs a human click.",
+      "Retrieval that is measured, not assumed: recall@k, precision@k and MRR against a labelled set.",
+      "Backends where correctness matters: money in a balance matrix, a test engine that submits on time.",
     ],
     color: "bg-blue-600",
   },
   {
     icon: Code2,
-    title: "What I Do",
+    title: "How I Build",
     description: [
-      "I turn coffee into web apps ☕ → 💻 (and vice versa sometimes).",
-      "Love cracking algorithmic puzzles - like sudoku but with rewards.",
-      "Share my learnings with others because we all grow together 🌱.",
+      "Read the failure mode first. Most agent bugs are a missing guard, not a missing prompt.",
+      "Keep the state machine in code: the model picks the words, Python or TypeScript picks the transition.",
+      "Write the test that would have caught it, then commit.",
     ],
     color: "bg-purple-600",
   },
   {
     icon: GoGoal,
-    title: "My Goals",
+    title: "What I Am Looking For",
     description: [
-      "Build products people actually need (not just GitHub flexes).",
-      "Become the dev who can handle anything - you just name it.",
-      "Land a sweet job and finally afford good coffee ☕ (and rent 😅).",
+      "AI engineer or backend roles where the system has to work, not just demo.",
+      "Teams shipping LLM features with real users and real consequences.",
+      "Work where I can own a component end to end, from schema to deploy.",
     ],
     color: "bg-green-600",
   },
   {
     icon: Lightbulb,
-    title: "My Philosophy",
+    title: "Outside Work",
     description: [
-      "Code should make life easier, not give you more headaches 🤯.",
-      "The best solution is often the simplest one (KISS principle!).",
-      "Every day you don't learn something new is a wasted day in tech.",
+      "Codeforces Expert, peak 1614. LeetCode Knight, peak 1968, 600+ problems solved.",
+      "Reliance Foundation Scholar 2023, selected from 58,000+ applicants.",
+      "Usually reading about systems I have no reason to need yet.",
     ],
     color: "bg-orange-600",
   },
@@ -51,23 +51,22 @@ export function About() {
     <SectionBackground>
       <section id="about">
         <div className="container mx-auto px-6">
-          <SectionTitle subtitle="Just a curious developer who loves turning ideas into reality (and debugging at 2 AM)">About Me</SectionTitle>
+          <SectionTitle subtitle="Final-year at IIT Kharagpur, building AI applications and the backend systems behind them">About Me</SectionTitle>
 
           {/* Introduction */}
           <div className="max-w-5xl mx-auto mb-10 text-center">
             <p className="text-base sm:text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-              Hey there! 👋 I'm <span className="text-blue-600 font-semibold">Shubhraj Singh Dodiya</span>,
-               a 3rd-year BS Chemistry student at IIT Kharagpur with a CSE minor and a Reliance Foundation Scholar. Somewhere between balancing molecules and coding, I got hooked on building cool stuff that actually helps people.
+              I'm a final-year <span className="text-blue-600 font-semibold">B.S. (Hons.) Chemistry</span> student at IIT Kharagpur, with a micro-specialisation in AI and Applications. Most of what I build sits between a model and a real system: an agent that has to be stopped before it writes, a retrieval pipeline that has to be measured, a ledger that has to stay correct when two people edit it at once.
 
-I've built projects like SplitMate (a trip expense splitter that saves friendships), TalkSpace (a chill platform for video calls, chats, and study sessions), and CrackCourse AI (an AI-powered course generator that makes learning smarter).
+              I interned at TCG Digital on AI products, where I built a supply-chain control tower agent with step-by-step human approval, and a retrieval evaluation harness for the SOP and contract documents. Before that I was the founding full-stack engineer at Crack NCET, building the exam engine, the payments and the video pipeline.
 
-When I'm not juggling React hooks or fixing CSS bugs, I'm grinding on Codeforces and LeetCode, chasing that next rating boost and solving tricky competitive programming problems. Tech and coding aren't just hobbies, they're my way of life.
+              My own projects are TripMate, an AI trip planner whose assistant can propose ledger changes but never commit them, MockMate AI, an interviewer that runs your code and grills you on your own resume, Smart Mess, which is in daily use at Patel Hall, and a Redis-like key-value store in C++17.
 
-Always learning, always building, and always up for a challenge. Let's code something awesome!
+              I'm looking for AI engineer and backend roles. The resume is one click away and the code is on GitHub.
             </p>
             <div className="mt-6 flex justify-center">
               <span className="text-sm sm:text-base inline-block bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 px-4 py-2 rounded-lg shadow">
-                🚀 I turn coffee into code and bugs into features
+                🔗 Resume, GitHub and LinkedIn are in the header and the footer
               </span>
             </div>
           </div>

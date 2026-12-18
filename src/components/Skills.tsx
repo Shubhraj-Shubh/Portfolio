@@ -1,7 +1,7 @@
 import { SectionTitle } from "./ui/SectionTitle";
 import { SectionBackground } from "./ui/SectionBackground";
 import { SkillCard } from "./ui/SkillCard";
-import { SiHtml5, SiCss3,SiC, SiNodedotjs ,SiJavascript,SiDrizzle,SiGooglegemini,SiYoutube,SiMongoose,SiSocketdotio,SiWebrtc,SiJsonwebtokens,SiClerk,SiRender, SiMaterialdesign, SiShadcnui, SiPostgresql, SiTypescript, SiReact, SiNextdotjs, SiTailwindcss, SiRedux, SiExpress,  SiMongodb, SiCplusplus, SiGit, SiGithub, SiPostman, SiVite, SiVercel,SiTwilio } from "react-icons/si";
+import { SiHtml5, SiCss3,SiC, SiNodedotjs ,SiJavascript,SiDrizzle,SiGooglegemini,SiYoutube,SiMongoose,SiSocketdotio,SiWebrtc,SiJsonwebtokens,SiClerk,SiRender, SiMaterialdesign, SiShadcnui, SiPostgresql, SiTypescript, SiReact, SiNextdotjs, SiTailwindcss, SiRedux, SiExpress,  SiMongodb, SiCplusplus, SiGit, SiGithub, SiPostman, SiVite, SiVercel,SiLangchain,SiFastapi,SiPython } from "react-icons/si";
 import { FaBook, FaUserLock,FaRobot } from "react-icons/fa6";
 import { VscVscode } from "react-icons/vsc";
 import { TbSql } from "react-icons/tb";
@@ -68,7 +68,7 @@ import { TbSql } from "react-icons/tb";
 //     <SectionBackground>
 //       <section id="skills">
 //         <div className="container mx-auto px-6">
-//           <SectionTitle subtitle="The tech stack I've been collecting like Pokémon cards - gotta catch 'em all! 🎯">Skills</SectionTitle>
+//           <SectionTitle subtitle="The tools I reach for, grouped by where they sit in a system">Skills</SectionTitle>
 
 //           <div className="max-w-6xl mx-auto grid grid-cols-3 md:grid-cols-6 lg:grid-cols-8 gap-4 sm:gap-6">
 //             {skills.map((tech) => (
@@ -110,6 +110,8 @@ const skillCategories = [
     skills: [
       { name: "Node.js", icon: SiNodedotjs, color: "#339933", url: "https://nodejs.org/" },
       { name: "Express.js", icon: SiExpress, color: "#000000", url: "https://expressjs.com/" },
+      { name: "Python", icon: SiPython, color: "#3776AB", url: "https://www.python.org/" },
+      { name: "FastAPI", icon: SiFastapi, color: "#009688", url: "https://fastapi.tiangolo.com/" },
       { name: "MongoDB", icon: SiMongodb, color: "#47A248", url: "https://www.mongodb.com/" },
       { name: "Mongoose", icon: SiMongoose, color: "#880000", url: "https://mongoosejs.com/" },
       { name: "PostgreSQL", icon: SiPostgresql, color: "#336791", url: "https://www.postgresql.org/" },
@@ -125,12 +127,16 @@ const skillCategories = [
       { name: "WebRTC", icon: SiWebrtc, color: "#333333", url: "https://webrtc.org/" },
       { name: "Socket.io", icon: SiSocketdotio, color: "#010101", url: "https://socket.io/" },
       { name: "Gemini API", icon: SiGooglegemini, color: "#8952FF", url: "https://ai.google.dev/gemini-api" },
-      { name: "Twilio API", icon: SiTwilio, color: "#F22F46", url: "https://www.twilio.com/" },
       { name: "YouTube API", icon: SiYoutube, color: "#FF0000", url: "https://developers.google.com/youtube/v3" },
-      { name: "Replicate API", icon: FaRobot, color: "#000000", url: "https://replicate.com/anotherjesse/zeroscope-v2-xl" },
-      { name: "Minimax API", icon: FaRobot, color: "#4A4A4A", url: "https://www.minimax.io/" },
-      { name: "ModelsLab API", icon: FaRobot, color: "#2563EB", url: "https://modelslab.com/" },
-      { name: "AI Guru Lab API", icon: FaRobot, color: "#16A34A", url: "https://ai-guru-lab.vercel.app/" },
+    ]
+  },
+  {
+    title: "AI & Agents",
+    skills: [
+      { name: "LangGraph", icon: SiLangchain, color: "#1C3C3C", url: "https://langchain-ai.github.io/langgraph/" },
+      { name: "MCP", icon: FaRobot, color: "#000000", url: "https://modelcontextprotocol.io" },
+      { name: "RAG", icon: FaBook, color: "#2563EB", url: "#" },
+      { name: "LLM Evaluation", icon: FaBook, color: "#9333EA", url: "#" },
     ]
   },
   {
@@ -151,9 +157,9 @@ const skillCategories = [
       { name: "C", icon: SiC, color: "#A8B9CC", url: "https://en.cppreference.com/w/c" },
       { name: "DSA", icon: FaBook, color: "#2563EB", url: "#" },
       { name: "OOP", icon: FaBook, color: "#9333EA", url: "#" },
-        // { name: "DBMS", icon: FaBook, color: "#16A34A", url: "#" },
-  // { name: "OS", icon: FaBook, color: "#EAB308", url: "#" },
-  // { name: "CN", icon: FaBook, color: "#DC2626", url: "#" },
+        { name: "DBMS", icon: FaBook, color: "#16A34A", url: "#" },
+  { name: "OS", icon: FaBook, color: "#EAB308", url: "#" },
+  { name: "CN", icon: FaBook, color: "#DC2626", url: "#" },
       { name: "System Design", icon: FaBook, color: "#F97316", url: "#" },
     ]
   },
@@ -164,7 +170,7 @@ export function Skills() {
     <SectionBackground>
       <section id="skills" className="py-20">
         <div className="container mx-auto px-6">
-          <SectionTitle subtitle="The tech stack I've been collecting like Pokémon cards - gotta catch 'em all! 🎯">Skills</SectionTitle>
+          <SectionTitle subtitle="The tools I reach for, grouped by where they sit in a system">Skills</SectionTitle>
 
           {/* Map over each category */}
           {skillCategories.map((category) => (
