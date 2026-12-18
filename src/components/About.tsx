@@ -55,7 +55,7 @@ export function About() {
 
           {/* Introduction */}
           <div className="max-w-5xl mx-auto mb-10 text-center">
-            <p className="text-base sm:text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
+            {/* <p className="text-base sm:text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
               I'm a final-year <span className="text-blue-600 font-semibold">B.S. (Hons.) Chemistry</span> student at IIT Kharagpur, with a micro-specialisation in AI and Applications. Most of what I build sits between a model and a real system: an agent that has to be stopped before it writes, a retrieval pipeline that has to be measured, a ledger that has to stay correct when two people edit it at once.
 
               I interned at TCG Digital on AI products, where I built a supply-chain control tower agent with step-by-step human approval, and a retrieval evaluation harness for the SOP and contract documents. Before that I was the founding full-stack engineer at Crack NCET, building the exam engine, the payments and the video pipeline.
@@ -63,12 +63,27 @@ export function About() {
               My own projects are TripMate, an AI trip planner whose assistant can propose ledger changes but never commit them, MockMate AI, an interviewer that runs your code and grills you on your own resume, Smart Mess, which is in daily use at Patel Hall, and a Redis-like key-value store in C++17.
 
               I'm looking for AI engineer and backend roles. The resume is one click away and the code is on GitHub.
-            </p>
-            <div className="mt-6 flex justify-center">
+            </p> */}
+            <p className="text-base sm:text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
+I'm a final-year <span className="text-blue-600 font-semibold">B.S. (Hons.) Chemistry</span> student at IIT Kharagpur, with a micro-specialisation in AI and Applications. Most of what I build sits between a model and a real system: an agent that has to be stopped before it writes, a retrieval pipeline that has to be measured, a ledger that has to stay correct when two people edit it at once.
+</p>
+
+<p className="text-base sm:text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
+I interned at TCG Digital on AI products, where I built a supply-chain control tower agent with step-by-step human approval, and a retrieval evaluation harness for the SOP and contract documents. Before that I was the founding full-stack engineer at Crack NCET, building the exam engine, the payments and the video pipeline.
+</p>
+
+<p className="text-base sm:text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
+My own projects are TripMate, an AI trip planner whose assistant can propose ledger changes but never commit them, MockMate AI, an interviewer that runs your code and grills you on your own resume, Smart Mess, which is in daily use at Patel Hall, and a Redis-like key-value store in C++17.
+</p>
+
+<p className="text-base sm:text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
+I'm looking for AI engineer and backend roles. The resume is one click away and the code is on GitHub.
+</p>
+            {/* <div className="mt-6 flex justify-center">
               <span className="text-sm sm:text-base inline-block bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 px-4 py-2 rounded-lg shadow">
                 🔗 Resume, GitHub and LinkedIn are in the header and the footer
               </span>
-            </div>
+            </div> */}
           </div>
 
           {/* About Section Cards */}

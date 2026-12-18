@@ -1,7 +1,8 @@
 import { SectionTitle } from "./ui/SectionTitle";
 import { SectionBackground } from "./ui/SectionBackground";
 import { SkillCard } from "./ui/SkillCard";
-import { SiHtml5, SiCss3,SiC, SiNodedotjs ,SiJavascript,SiDrizzle,SiGooglegemini,SiYoutube,SiMongoose,SiSocketdotio,SiWebrtc,SiJsonwebtokens,SiClerk,SiRender, SiMaterialdesign, SiShadcnui, SiPostgresql, SiTypescript, SiReact, SiNextdotjs, SiTailwindcss, SiRedux, SiExpress,  SiMongodb, SiCplusplus, SiGit, SiGithub, SiPostman, SiVite, SiVercel,SiLangchain,SiFastapi,SiPython } from "react-icons/si";
+// import { SiHtml5, SiCss3,SiC, SiNodedotjs ,SiJavascript,SiDrizzle,SiGooglegemini,SiYoutube,SiMongoose,SiSocketdotio,SiWebrtc,SiJsonwebtokens,SiClerk,SiRender, SiMaterialdesign, SiShadcnui, SiPostgresql, SiTypescript, SiReact, SiNextdotjs, SiTailwindcss, SiRedux, SiExpress,  SiMongodb, SiCplusplus, SiGit, SiGithub, SiPostman, SiVite, SiVercel,SiLangchain,SiFastapi,SiPython } from "react-icons/si";
+import { SiC, SiNodedotjs ,SiJavascript,SiDrizzle,SiGooglegemini,SiYoutube,SiSocketdotio,SiWebrtc,SiJsonwebtokens,SiClerk,SiRender, SiMaterialdesign, SiShadcnui, SiPostgresql, SiTypescript, SiReact, SiNextdotjs, SiTailwindcss, SiExpress,  SiMongodb, SiCplusplus, SiGit, SiGithub, SiPostman, SiVercel,SiLangchain,SiFastapi,SiPython } from "react-icons/si";
 import { FaBook, FaUserLock,FaRobot } from "react-icons/fa6";
 import { VscVscode } from "react-icons/vsc";
 import { TbSql } from "react-icons/tb";
@@ -84,19 +85,28 @@ import { TbSql } from "react-icons/tb";
 
 // New Data Structure for Skills
 const skillCategories = [
+  // {
+  //   title: "Frontend",
+  //   skills: [
+  //     // { name: "HTML", icon: SiHtml5, color: "#E34F26", url: "https://developer.mozilla.org/en-US/docs/Web/HTML" },
+  //     // { name: "CSS", icon: SiCss3, color: "#1572B6", url: "https://developer.mozilla.org/en-US/docs/Web/CSS" },
+  //     { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript" },
+  //     { name: "TypeScript", icon: SiTypescript, color: "#3178C6", url: "https://www.typescriptlang.org/" },
+  //     { name: "React", icon: SiReact, color: "#61DAFB", url: "https://react.dev/" },
+  //     // { name: "Vite", icon: SiVite, color: "#646CFF", url: "https://vitejs.dev/" },
+  //     { name: "Next.js", icon: SiNextdotjs, color: "#000000", url: "https://nextjs.org/" },
+  //     // { name: "Redux", icon: SiRedux, color: "#764ABC", url: "https://redux.js.org/" },
+  //   ]
+  // },
   {
-    title: "Frontend",
-    skills: [
-      { name: "HTML", icon: SiHtml5, color: "#E34F26", url: "https://developer.mozilla.org/en-US/docs/Web/HTML" },
-      { name: "CSS", icon: SiCss3, color: "#1572B6", url: "https://developer.mozilla.org/en-US/docs/Web/CSS" },
-      { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript" },
-      { name: "TypeScript", icon: SiTypescript, color: "#3178C6", url: "https://www.typescriptlang.org/" },
-      { name: "React", icon: SiReact, color: "#61DAFB", url: "https://react.dev/" },
-      { name: "Vite", icon: SiVite, color: "#646CFF", url: "https://vitejs.dev/" },
-      { name: "Next.js", icon: SiNextdotjs, color: "#000000", url: "https://nextjs.org/" },
-      { name: "Redux", icon: SiRedux, color: "#764ABC", url: "https://redux.js.org/" },
-    ]
-  },
+  title: "Frontend",
+  skills: [
+    { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript" },
+    { name: "TypeScript", icon: SiTypescript, color: "#3178C6", url: "https://www.typescriptlang.org/" },
+    { name: "React", icon: SiReact, color: "#61DAFB", url: "https://react.dev/" },
+    { name: "Next.js", icon: SiNextdotjs, color: "#000000", url: "https://nextjs.org/" },
+  ]
+},
   {
     title:"UI & Styling",
     skills:[
@@ -113,7 +123,7 @@ const skillCategories = [
       { name: "Python", icon: SiPython, color: "#3776AB", url: "https://www.python.org/" },
       { name: "FastAPI", icon: SiFastapi, color: "#009688", url: "https://fastapi.tiangolo.com/" },
       { name: "MongoDB", icon: SiMongodb, color: "#47A248", url: "https://www.mongodb.com/" },
-      { name: "Mongoose", icon: SiMongoose, color: "#880000", url: "https://mongoosejs.com/" },
+      // { name: "Mongoose", icon: SiMongoose, color: "#880000", url: "https://mongoosejs.com/" },
       { name: "PostgreSQL", icon: SiPostgresql, color: "#336791", url: "https://www.postgresql.org/" },
       { name: "Drizzle ORM", icon: SiDrizzle, color: "#C5F74F", url: "https://orm.drizzle.team/" },
       { name: "SQL", icon: TbSql, color: "#00758F", url: "https://www.ibm.com/think/topics/structured-query-language" },
