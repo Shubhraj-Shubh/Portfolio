@@ -40,7 +40,7 @@ const badges = [
   {
     id: "codeforces",
     platform: "CodeForces",
-    title: "Rating(max.) 1366",
+    title: "Rating(max.) 1614",
     image: "/assets/Shubhraj-codeforces-logo.png",
     profile: "https://codeforces.com/profile/Shubhraj",
   },
@@ -49,7 +49,7 @@ const badges = [
   {
     id: "leetcode",
     platform: "Leetcode",
-    title: "Rating(max.) 1728",
+    title: "Rating(max.) 1968",
     image: "/assets/Shubhraj-leetcode-logo.png",
     profile: "https://leetcode.com/u/Shubhraj-/",
   },
