@@ -15,7 +15,7 @@ Also built an enterprise research engine that plans a report, writes its section
   },
 
   {
-    title: "Founding Full-Stack Engineer",
+    title: "Co-Founder & Founding Full-Stack Engineer",
     company: "Crack NCET",
     period: "August 2025 - April 2026",
     description: `Built the computer-based test engine: sectioned papers, server-side timing and automatic submission at the deadline.
@@ -32,7 +32,7 @@ export function Experience() {
     <SectionBackground>
       <section id="experience">
         <div className="container mx-auto px-8">
-          <SectionTitle subtitle="Two roles: AI products at TCG Digital, and the founding engineering seat at Crack NCET">Experience</SectionTitle>
+          <SectionTitle subtitle="Two roles: AI products at TCG Digital, and co-founder of Crack NCET">Experience</SectionTitle>
           <div className="relative border-l-2 border-blue-600 dark:border-blue-500 max-w-5xl mx-auto space-y-10">
             {experiences.map((exp, index) => (
               <ExperienceCard key={index} {...exp} />
